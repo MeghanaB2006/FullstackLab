@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Lists</title>
+</head>
+<body>
+    <h3>1.Ordered List</h3>
+    <ol>
+        <li>First item</li>
+        <li>Second item</li>
+    </ol>
+    <h3>2.Unordered List</h3>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+    </ul>
+    <h3>3.Nested List</h3>
+    <ul>
+        <li>Fruits
+            <ul>
+                <li>Mango</li>
+                <li>Orange</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>4.Ordered List inside Unordered List</h3>
+    <ul>
+        <li>Steps to Start
+            <ol>
+                <li>Open file</li>
+                <li>Run code</li>
+            </ol>
+        </li>
+    </ul>
+    <h3>5.Definition List</h3>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Used to create web pages.</dd>
+        <dt>CSS</dt>
+        <dd>Used to style web pages.</dd>
+    </dl>
+</body>
+</html>
+
+    
