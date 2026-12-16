@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>lab5</title>
+<style> button {
+background-color: rgb(232, 247, 60);
+transition: background-color 0.3s;
+}
+
+button:hover { background-color: rgb(254, 118, 50);
+ 
+}
+.box {
+ 
+width: 80px; height: 80px;
+background-color: rgb(104, 217, 251); margin: 50px;
+animation: rotate 2s linear infinite;
+ 
+}
+
+@keyframes rotate { from {
+transform: rotate(0deg);
+}
+to {
+transform: rotate(360deg);
+}
+}
+</style>
+</head>
+<body>
+<h1> CSS Transitions & Animations</h1>
+<section>
+<p>On hover, smoothly change a button's background color over 0.3 s (transition).</p>
+<button> button 1
+</button>
+</section>
+<section>
+<p>Animations</p>
+<div class="box"></div>
+</section>
+</body>
+</html>
